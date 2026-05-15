@@ -149,7 +149,7 @@ QtObject {
         const actionData = actionParts.slice(1).join(":");
 
         if (actionType === "copy") {
-            Quickshell.execDetached(["sh", "-c", "echo -n '" + actionData + "' | dms cl copy"]);
+            Quickshell.execDetached(["sh", "-c", "echo -n '" + actionData + "' | hype cl copy"]);
             if (typeof ToastService !== "undefined")
                 ToastService.showInfo(I18n.tr("Copied to clipboard"), actionData);
         }
